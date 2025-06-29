@@ -1,5 +1,5 @@
 {
-  "name": "ruoyi",
+  "name": "xingqiao",
   "version": "3.6.6",
   "description": "财富管理系统",
   "author": "财富",
@@ -21,7 +21,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://gitee.com/y_project/RuoYi-Cloud.git"
+    "url": ""
   },
   "dependencies": {
     "@riophae/vue-treeselect": "0.4.0",
