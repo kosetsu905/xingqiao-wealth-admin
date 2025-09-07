@@ -1,0 +1,52 @@
+import request from '@/utils/request'
+
+// 查询客户信息列表
+export function listInfo(query) {
+  return request({
+    url: '/system/client/customer/list',
+    method: 'get',
+    params: query
+  })
+}
+
+// 查询客户信息详细
+export function getInfo(id) {
+  return request({
+    url: '/system/client/customer/' + id,
+    method: 'get'
+  })
+}
+
+// 新增客户信息
+export function addInfo(data) {
+  return request({
+    url: '/system/client/customer',
+    method: 'post',
+    data: data
+  })
+}
+
+// 修改客户信息
+export function updateInfo(data) {
+  return request({
+    url: '/system/client/customer',
+    method: 'put',
+    data: data
+  })
+}
+
+export function authInfo(data) {
+  return request({
+    url: '/system/client/customer/authInfo',
+    method: 'put',
+    data: data
+  })
+}
+
+// 删除客户信息
+export function delInfo(id) {
+  return request({
+    url: '/system/client/customer/' + id,
+    method: 'delete'
+  })
+}
